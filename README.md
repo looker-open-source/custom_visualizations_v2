@@ -8,13 +8,17 @@ The visualizations provided in this repository are intended to serve as examples
 
 [Looker](https://looker.com/)'s Visualization API provides a simple JavaScript interface to creating powerful, customizable visualizations that seamlessly integrate into your data applications. :bar_chart: :chart_with_downwards_trend: :chart_with_upwards_trend:
 
-### [Getting Started Guide &rarr;](docs/getting_started.md)
+## Documentation
 
-### [Visualization API Reference &rarr;](docs/api_reference.md)
+Official documentation for Looker custom visualizations is hosted on Google Cloud Documentation:
+
+* [Getting Started Guide](https://docs.cloud.google.com/looker/docs/custom-vis-getting-started)
+* [Visualization API 2.0 Reference](https://docs.cloud.google.com/looker/docs/custom-vis-api-reference)
+* [Custom Color Palette Example](https://docs.cloud.google.com/looker/docs/custom-vis-custom-color-palette)
 
 ### [View Examples Library &rarr;](src/examples)
 
-# Getting Started
+# Local Development
 
 1. [Ensure you have Yarn installed.](https://yarnpkg.com)
 2. Run `yarn`
